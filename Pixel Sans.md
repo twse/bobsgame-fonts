@@ -188,7 +188,7 @@ The current release includes support for the characters listed below.
 | 10780-107BF | Latin Extended-F                        | (all)    |
 | 10EC0-10EFF | Arabic Extended-C                       | 3/60     |
 | 11FB0-11FBF | Lisu Supplement                         | (all)    |
-| 1CC00-1CEBF | Symbols for Legacy Computing Supplement | 577/695  |
+| 1CC00-1CEBF | Symbols for Legacy Computing Supplement | 580/695  |
 | 1CEC0-1CEFF | Miscellaneous Symbols Supplement        | 44/53    |
 | 1D100-1D1FF | Musical Symbols                         | 225/256  |
 | 1D250-1D28F | Musical Symbols Supplement              | 30/50    |
@@ -198,7 +198,7 @@ The current release includes support for the characters listed below.
 | 1DF00-1DFFF | Latin Extended-G                        | (all)    |
 | 1E030-1E08F | Cyrillic Extended-D                     | (all)    |
 | 1F100-1F1FF | Enclosed Alphanumeric Supplement        | 180/201  |
-| 1F300-1F5FF | Miscellaneous Symbols and Pictographs   | 295/768  |
+| 1F300-1F5FF | Miscellaneous Symbols and Pictographs   | 300/768  |
 | 1F600-1F64F | Emoticons                               | 31/80    |
 | 1F650-1F67F | Ornamental Dingbats                     | 15/48    |
 | 1F680-1F6FF | Transport and Map Symbols               | 40/120   |
@@ -341,6 +341,7 @@ Use Registry Editor (Windows 10 and 11 adds the program as a shortcut in the **W
 * Doki Doki Majo Shinpan 2 Duo
 * Dungeons and Dams
 * Dungeons of Windaria
+* Dynasty Warriors DS: Fighter's Battle
 * Element Hunters – The NFTR files are encoded in Unicode, though many Shift-JIS characters not normally needed in-game are omitted.
 * Emblem of Gundam
 * Eyeshield 21: Max Devilpower!
