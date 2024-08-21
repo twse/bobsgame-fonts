@@ -198,7 +198,7 @@ The current release includes support for the characters listed below.
 | 1DF00-1DFFF | Latin Extended-G                        | (all)    |
 | 1E030-1E08F | Cyrillic Extended-D                     | (all)    |
 | 1F100-1F1FF | Enclosed Alphanumeric Supplement        | 180/201  |
-| 1F300-1F5FF | Miscellaneous Symbols and Pictographs   | 295/768  |
+| 1F300-1F5FF | Miscellaneous Symbols and Pictographs   | 300/768  |
 | 1F600-1F64F | Emoticons                               | 31/80    |
 | 1F650-1F67F | Ornamental Dingbats                     | 15/48    |
 | 1F680-1F6FF | Transport and Map Symbols               | 40/120   |
